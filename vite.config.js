@@ -7,7 +7,6 @@ export default defineConfig({
   // server: {
   //   host: '10.16.1.54', // atau '0.0.0.0'
   // },
-  base:"/portofolio",
   build: {  
     "outDir": "docs"
   }
